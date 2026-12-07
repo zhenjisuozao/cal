@@ -1,7 +1,7 @@
 {
- "rev": 168,
+ "rev": 169,
  "source": "md",
- "updatedAt": "2026-12-07T08:09:32+08:00",
+ "updatedAt": "2026-12-07T11:23:14+08:00",
  "tasks": [
   {
    "id": "194c5cb73d0de0a2",
@@ -364,6 +364,32 @@
    "done": false,
    "rem": [
     1440
+   ]
+  },
+  {
+   "id": "693b6d7ecef45984",
+   "title": "沐沐集会：穿代表祖国文化的衣服（3–5年级，太子湾剧院）",
+   "date": "2026-12-11",
+   "time": "07:45",
+   "q": 2,
+   "note": "Family；Agnes / 3C；着装 heart country（代表祖国文化）；学校只写了 7:45 开始，结束时间未写，占位30分；来源：11/29 手钟 CCA 日程单，12/07 Grok Bot 嘱一并记下；Google 日历事件 id：g8nsdiq0og3o8m1j01gv9kf2cg；提醒事项待手机连上补写 Family 清单",
+   "done": false,
+   "rem": [
+    720,
+    60
+   ]
+  },
+  {
+   "id": "ec3c560df10c135c",
+   "title": "昕昕（PK2B）校园开放活动 Learning Comes Alive Expo @鲸山各班教室",
+   "date": "2026-12-11",
+   "time": "08:30",
+   "q": 2,
+   "note": "Family；Amelia / Chen Yixin；Anna Xu 经 Toddle 邮件 12/07 08:33 更正/再邀请（12/01 已通知，时间未改）；不用回复、无表单；时长60分；同日 19:00 大学同学聚餐不冲突；冲突提示（仅看板）：若高才通在 12/11 当天递交且四人须在香港，会与这场上午活动冲突，官方最迟 2027-01-16；12/07 11:20 Grok Bot 转交；Google 日历事件 id：f4uus6jve3un4k2gcqj57phhls；提醒事项待手机连上补写 Family 清单",
+   "done": false,
+   "rem": [
+    1440,
+    60
    ]
   },
   {
