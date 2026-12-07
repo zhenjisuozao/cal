@@ -1,7 +1,7 @@
 {
- "rev": 170,
+ "rev": 171,
  "source": "md",
- "updatedAt": "2026-12-07T11:23:34+08:00",
+ "updatedAt": "2026-12-07T18:28:00+08:00",
  "tasks": [
   {
    "id": "194c5cb73d0de0a2",
@@ -386,6 +386,31 @@
    "time": "08:30",
    "q": 2,
    "note": "Family；Amelia / Chen Yixin；Anna Xu 经 Toddle 邮件 12/07 08:33 更正/再邀请（12/01 已通知，时间未改）；不用回复、无表单；时长60分；同日 19:00 大学同学聚餐不冲突；冲突提示（仅看板）：若高才通在 12/11 当天递交且四人须在香港，会与这场上午活动冲突，官方最迟 2027-01-16；12/07 11:20 Grok Bot 转交；Google 日历事件 id：f4uus6jve3un4k2gcqj57phhls；提醒事项待手机连上补写 Family 清单",
+   "done": false,
+   "rem": [
+    1440,
+    60
+   ]
+  },
+  {
+   "id": "59c106a5a5e742ff",
+   "title": "小学部校长咖啡会 Toddle 登记截止",
+   "date": "2026-12-13",
+   "time": "09:00",
+   "q": 2,
+   "note": "Family；沐沐（Agnes / Grade 3）；可选参加 12/15 08:15–09:15 咖啡会，须在 Toddle 登记，去不了也可提交问题；来源：SIS Cathy Liu via Toddle，2026-12-07 13:49，主题 December Coffee with the Principal，署名小学部校长 Erin Threlfall；关联学生邮件显示 Chen, Yir… + 1 more（Grade 3）；时长15分；12/07 18:26 Grok Bot 转交；Google 日历事件 id：2rfa1ni2vlioqst99c9fgvg4gc；提醒事项待手机连上补写 Family 清单",
+   "done": false,
+   "rem": [
+    0
+   ]
+  },
+  {
+   "id": "d0e304624436b137",
+   "title": "小学部校长咖啡会 @太子湾校区 5 楼 520 室",
+   "date": "2026-12-15",
+   "time": "08:15",
+   "q": 2,
+   "note": "Family；沐沐（Agnes / Grade 3）；可选参加，须在 Toddle 登记（截止 12/13）；去不了也可提交问题；主题：培养孩子的慷慨，随后开放提问；来源：SIS Cathy Liu via Toddle，2026-12-07 13:49，主题 December Coffee with the Principal，署名小学部校长 Erin Threlfall；时长60分；12/07 18:26 Grok Bot 转交；Google 日历事件 id：o5ea9blv03ntmfo5ds3dq047io；提醒事项待手机连上补写 Family 清单",
    "done": false,
    "rem": [
     1440,
